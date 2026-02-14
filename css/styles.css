@@ -112,9 +112,10 @@ body{
 }
 .endtext .close{
   position: absolute;
-  top: 0;
-  right: 0;
+  top: 10px;
+  right: -50px;
   cursor: pointer;
+  font-size: 25px;   /* ← tamaño más pequeño */
   text-shadow: 2px 4px 3px rgba(0,0,0,0.3);
 }
 .endtext h1,
